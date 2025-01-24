@@ -1,3 +1,4 @@
+# >>STILL IN PROGRESS<<
 Over break, I developed a prototype using all my parts and actually got it flying, which did not last long before I crashed it into the snow. There's several issues with this build which I believe I will need to tear apart the whole thing and rebuild. When I return to UMass, I will utilize the makerspace's extensive resources to fix it, and I will be documenting most of it, unlike this prototype I tried to assemble quickly to make sure no parts were faulty (although some might be after the crash lol)
 
 I am going to dump a bunch of pics I took throughout the prototype in here for now:
